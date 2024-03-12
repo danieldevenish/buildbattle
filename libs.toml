@@ -1,0 +1,30 @@
+[versions]
+kotlin = "1.9.22"
+shadow = "8.1.1"
+minecraft = "1.20.4-R0.1-SNAPSHOT"
+userdev = "1.5.11"
+pluginyml = "0.6.0"
+runtask = "2.2.3"
+
+configurate = "4.1.2"
+fsmchamp = "4dd6f7231a"
+lamp = "3.1.9"
+if = "0.10.13"
+
+[plugins]
+shadow = { id = "com.github.johnrengelman.shadow", version.ref = "shadow" }
+userdev = { id = "io.papermc.paperweight.userdev", version.ref = "userdev" }
+pluginyml = { id = "net.minecrell.plugin-yml.bukkit", version.ref = "pluginyml" }
+runtask = { id = "xyz.jpenilla.run-paper", version.ref = "runtask" }
+
+[libraries]
+configurate-yaml = { module = "org.spongepowered:configurate-yaml", version.ref = "configurate" }
+configurate-gson = { module = "org.spongepowered:configurate-gson", version.ref = "configurate" }
+configurate-kotlin = { module = "org.spongepowered:configurate-extra-kotlin", version.ref = "configurate" }
+fsmchamp = { module = "com.github.SimplyMerlin:FSMChamp", version.ref = "fsmchamp" }
+
+lamp-common = { module = "com.github.Revxrsal.Lamp:common", version.ref = "lamp" }
+lamp-bukkit = { module = "com.github.Revxrsal.Lamp:bukkit", version.ref = "lamp" }
+lamp-brigadier = { module = "com.github.Revxrsal.Lamp:brigadier", version.ref = "lamp" }
+
+inventoryframework = { module = "com.github.stefvanschie.inventoryframework:IF", version.ref = "if"}
